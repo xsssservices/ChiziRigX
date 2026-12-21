@@ -37,6 +37,8 @@ node_modules
 /.sass-cache
 /connect.lock
 /coverage
+/artifacts/stockfish-chess/test-results/
+/artifacts/stockfish-chess/playwright-report/
 /libpeerconnection.log
 npm-debug.log
 yarn-error.log
